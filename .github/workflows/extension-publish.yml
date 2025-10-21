@@ -2,6 +2,9 @@ name: Publish Stonebranch Extension
 
 on: [push]
 
+permissions:
+  contents: write
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
